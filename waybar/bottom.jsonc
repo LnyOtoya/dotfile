@@ -25,6 +25,7 @@
       "escape": false,
       "tooltip": true,
       "on-click": "pavucontrol --tab=3",
+      "on-click-right": "$HOME/.config/waybar/scripts/audio-output.sh",
       "on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 1%+",
       "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 1%-"
   },

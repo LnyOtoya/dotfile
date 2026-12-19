@@ -36,7 +36,7 @@
   "custom/recording": {
     "exec": "$HOME/.config/waybar/scripts/recording.sh",
     "return-type": "json",
-    "interval": 2,
+    "interval": 1,
     "format": "{}",
     "hide-empty-text": true,
     "tooltip": false
